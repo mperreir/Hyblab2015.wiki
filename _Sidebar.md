@@ -2,4 +2,4 @@
 * [Environnement de développement et de test](Environnement de développement et de test) 
 * [Outils de collaboration](Outils de collaboration)
 * [Technologies coté serveur](Technologies coté serveur)
-    * [Serveur web + scripting : NodeJs](Technologies coté serveur#Serveur web + scripting : NodeJs)
+    * [NodeJs](Technologies coté serveur#NodeJs)
