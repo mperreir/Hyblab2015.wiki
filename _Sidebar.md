@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Introduction](Introduction)
 * [Environnement de développement et de test](Environnement de développement et de test) 
 * [Outils de collaboration](Outils de collaboration)
 * [Technologies coté serveur](Technologies coté serveur)
@@ -26,3 +26,6 @@
         * [Animations CSS](Autres technologies#Trucs à la mode#Animations CSS)
         * [Site web responsive ou adaptive](Autres technologies#Trucs à la mode#Site web responsive ou adaptive)
         * [Intégration de vidéos et de son](Autres technologies#Trucs à la mode#Intégration de vidéos et de son)
+* [Data journalisme](Data journalisme)
+    * [Data-visualisation ?](Data journalisme#Data-visualisation ?)
+    * [Les données](Data journalisme#Les données)
