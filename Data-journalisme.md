@@ -41,7 +41,7 @@ D3js n'est absolument pas la seule librairie de visualisation de données exista
 
 Pour faire du data-journalisme, il faut des données... 
 
-#### Récupération
+### Récupération
 
 Durant le Hyblab, celles-ci devraient en théorie vous être livrées par votre média partenaire. Mais il peut s'avérer nécessaire de récupérer des données complémentaires !
 
