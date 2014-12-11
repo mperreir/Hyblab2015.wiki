@@ -1,4 +1,4 @@
-## Serveur web + scripting : NodeJs 
+## NodeJs 
 *[Obligatoire]*
 
 Plateforme permettant l'exécution de code javascript sur un serveur. Pour plus d'information sur le langage javascript, voir la documentation des technologies client.
