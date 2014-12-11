@@ -25,7 +25,7 @@ Documentation et outils à consulter:
 Il existe bien entendu de nombreux moteurs de base de données utilisables avec NodeJS (et c9.io) : [MySQL](http://www.mysql.fr/), etc.
 Dans le cadre des projets Hyblab on n'utilisera que MongoDb ou MySQL (pour faciliter l'intégration de vos applications web chez l'hébergeur de Ouest Médialab). N'hésitez pas à consulter la documentation de C9 concernant [l'intégration de MySQL](https://docs.c9.io/setting_up_mysql.html) dans vos projets.
 
-## Framework pour applications web : Express.js 
+## Framework pour applications web_:_Express.js 
 *[Facultatif mais vivement conseillé pour se simplifier la vie]*
 
 Express est un framework minimaliste pour faciliter la création d'applications web avec NodeJS. Il fournit en particulier une gestion des routes, des cookies, des sessions, etc.
