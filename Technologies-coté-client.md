@@ -50,7 +50,7 @@ Documentation à consulter:
 ## Bootstrap
 *[Facultatif]*
 
-Framework CSS simplifiant grandement d'utilisation des CSS et leur adaptation aux contraintes modernes (site responsive par exemple).
+Framework CSS simplifiant grandement d'utilisation des CSS et leur adaptation aux contraintes modernes (site responsive par exemple). Bootstrap n'est pas le seul framework responsive existant, vous pouvez consulter une liste d'autres outils [ici](http://designinstruct.com/roundups/html5-frameworks/).
 
 Documentation à consulter:
 - La [documentation officielle](http://getbootstrap.com/css/) de Bootstrap.
