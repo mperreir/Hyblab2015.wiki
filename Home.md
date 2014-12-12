@@ -9,8 +9,7 @@ Les pages de ce Wiki décrivent les différents éléments techniques pouvant ê
 
 Vous pouvez également consulter:
 - Les codes sources des [projets de l'année passée](https://github.com/mperreir/Hyblab2014)
-- Le [code d'un projet d'exemple](http://madoc.univ-nantes.fr/mod/url/view.php?id=221455) spécifiquement mis à votre disposition cette année pour que vous ayez une première base de travail simple.
-Ce projet utilise les technologies suivantes. Les données affichées sont récupérées via l'API de l'open data Nantais.
+- Le [code d'un projet d'exemple](http://madoc.univ-nantes.fr/mod/url/view.php?id=221455) spécifiquement mis à votre disposition cette année pour que vous ayez une première base de travail simple. Les données affichées sont récupérées via l'API de l'open data Nantais. Ce projet utilise les technologies suivantes. 
     * Coté serveur:
         * [Nodejs](http://nodejs.org/)
         * Le micro-framework [Express](http://expressjs.com/)
