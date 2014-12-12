@@ -30,9 +30,12 @@ Documentation à consulter:
 
 ## Serialisation des données (JSON, XML, CSV, etc.)
 
-TODO !!!
-
-[Décodage du format CSV](https://code.google.com/p/jquery-csv/)
+Généralement votre serveur va devoir envoyer des données au navigateur par le biais d'un format de [sérialisation de données](http://fr.wikipedia.org/wiki/S%C3%A9rialisation). Ces données peuvent provenir d'une base de données hébergée par le serveur ou d'un fichier stocké dans son arborescence. Dans tous les cas il va falloir que votre code javascript coté client puisse transformer ces données en objets javacript qu'il saura manipuler. Ce 'décodage' des données est plus ou moins direct, en fonction du format initiale renvoyé par le serveur:
+* Les données JSON sont nativement supportés par les navigateurs récents via la commande `JSON.parse()`
+* Les données XML peuvent être manipulés simplement avec les opérateurs classique que propose JQuery pour le HTML
+* Il faudra passer par une libraire spécialisée  pour le [décodage du format CSV](http://papaparse.com/)
+* Il faudra passer par une libraire spécialisée  pour le [décodage du format XLS](https://github.com/SheetJS/js-xls)
+* Il faudra passer par une libraire spécialisée  pour le [décodage du format XLSX](https://github.com/SheetJS/js-xlsx)
 
 ## Quelques éléments de sécurité
 *[A consulter !]*
