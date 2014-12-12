@@ -3,7 +3,7 @@
 L'objectif de ce Wiki est de fournir une documentation collaborative (vous pouvez donc contribuer) pour les étudiants de Polytech Nantes qui participent à la réalisation technique de ces projets. Vous avez accès ici à un wiki collaboratif initialement alimenté par l'équipe pédagogique. 
 
 Vous avez donc la possibilité de (et êtes encouragés à) rajouter des informations afin de partager votre savoir.
-L'éditions des pages du wiki s'effectue en Markdown. Merci de ne pas faire de copier-coller d'autres sites webs. Si un site propose une information intéressante, autant effectuer un lien vers celui-ci.
+L'éditions des pages du wiki s'effectue en Markdown. Merci de ne pas faire de copier-coller d'autres sites webs. Si un site propose une information intéressante, autant effectuer un lien vers celui-ci. Veuillez noter également que si vous ajouter de nouvelles sections et sous-sections à ce document, il faudra que vous mettiez à jour (manuellement) le menu présent à la droite de ce texte qui donnée une vue d'ensemble de la documentation.
 
 Les pages de ce Wiki décrivent les différents éléments techniques pouvant être utiles au développement des applications web de data-visualisation du Hyblab. 
 
