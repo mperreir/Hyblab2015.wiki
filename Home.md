@@ -11,14 +11,12 @@ Vous pouvez également consulter:
 - Les codes sources des [projets de l'année passée](https://github.com/mperreir/Hyblab2014)
 - Le [code d'un projet d'exemple](http://madoc.univ-nantes.fr/mod/url/view.php?id=221455) spécifiquement mis à votre disposition cette année pour que vous ayez une première base de travail simple.
 Ce projet utilise les technologies suivantes. Les données affichées sont récupérées via l'API de l'open data Nantais.
-
-Coté serveur:
-* [Nodejs](http://nodejs.org/)
-* Le micro-framework [Express](http://expressjs.com/)
-* Le module [request](https://www.npmjs.org/package/request) pour nodejs
-
-Coté client:
-* HTML + CSS + Javascript
-* [JQuery](http://jquery.com/) pour la requête GET en AJAX et la manipulation des éléments HTML
-* Bootstrap pour rendre le site responsive
-* [D3js](http://d3js.org/) pour créer la data-visualisation
+    * Coté serveur:
+        * [Nodejs](http://nodejs.org/)
+        * Le micro-framework [Express](http://expressjs.com/)
+        * Le module [request](https://www.npmjs.org/package/request) pour nodejs
+    * Coté client:
+        * HTML + CSS + Javascript
+        * [JQuery](http://jquery.com/) pour la requête GET en AJAX et la manipulation des éléments HTML
+        * Bootstrap pour rendre le site responsive
+        * [D3js](http://d3js.org/) pour créer la data-visualisation
