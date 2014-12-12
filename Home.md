@@ -1,4 +1,4 @@
-Bienvenue dans le Wiki des projets du Hyblab2015 !
+# Bienvenue dans le Wiki des projets du Hyblab2015 !
 
 L'objectif de ce Wiki est de fournir une documentation collaborative (vous pouvez donc contribuer) pour les étudiants de Polytech Nantes qui participent à la réalisation technique de ces projets. Vous avez accès ici à un wiki collaboratif initialement alimenté par l'équipe pédagogique. 
 
