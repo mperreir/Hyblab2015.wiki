@@ -3,7 +3,7 @@ Comme indiqué dans le titre, nous parlons ici de toutes les technologies utilis
 ## HTML
 *[Obligatoire]*
 
-Le langage à balise à utiliser pour afficher des éléments (texte, images, etc.) dans un navigateur web. La dernière version en date (et à utiliser) est HTML5. Attention à bien utiliser ce langage et respecter la sémantique des balises (ex: un tableau sert à pour afficher des données, pas à faire de la mise en page).
+Le langage à balise à utiliser pour afficher des éléments (texte, images, etc.) dans un navigateur web. La dernière version en date (et à utiliser) est HTML5. Attention à bien utiliser ce langage et respecter la sémantique des balises (ex: un tableau sert à pour afficher des données, [pas à faire de la mise en page](http://en.wikipedia.org/wiki/Tableless_web_design)).
 
 Documentation à consulter:
 - Référence HTML [W3Schools](http://www.w3schools.com/html).
