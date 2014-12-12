@@ -9,7 +9,7 @@ Vous pourrez en effet utiliser les [fonctionnalités de partage](https://docs.c9
 
 A titre d'illustration et afin que vous puissiez vous former rapidement aux technologies que vous aurez à utilisez durant le Hyblab, nous avons créé et partagé un workspace d'exemple d'application de visualisation de données. Vous pourrez le consulter ici : <https://ide.c9.io/mperreir/simple-hyblab-example>. Si vous suivez les indications fournies dans le fichier Readme de ce projet et réussissez à lancer le code sur le serveur, vous pourrez consulter l'application de visualisation ici : <https://simple-hyblab-example-mperreir.c9.io/> (si vous avez de la chance, le serveur est peut être déjà lancé et vous pouvez directement consulter l'application).
 
-## Dépot GitHub du Hyblab 2015
+## Dépot GitHub
 *[Obligatoire]*
 
 Nous regrouperons tous les projets **finalisés** sur le dépot GitHub Hyblab2015. Nous vous demandons donc de stocker votre code sur GitHub en suivant la procédure décrite ci-dessous.
