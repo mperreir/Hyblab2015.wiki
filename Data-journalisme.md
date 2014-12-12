@@ -102,7 +102,7 @@ Attention au poids de ces données géographique qui peut vite devenir important
 Attention également au piège des différents référentiels et méthodes de projection (Lambert93, WGS84, etc.). Allez jeter un petit coup d’œil [ici](http://fr.wikipedia.org/wiki/Syst%C3%A8me_de_coordonn%C3%A9es_%28cartographie%29) pour en savoir plus. Notez également qu'il existe des outils de [conversion de données géographiques](http://ogre.adc4gis.com/).
 
 
-#### Quels outils utiliser pour la cartographie
+#### Quels outils utiliser pour la cartographie ?
 
 Ce sont principalement des librairies Javascript. Ces outils travaillent généralement avec des services de cartographie en ligne ([google maps](https://developers.google.com/maps/), [open street maps](http://openstreetmap.fr/outils), etc.) et des données externes fournies au format [GeoJSON](http://geojson.org/).
 - [D3js](http://d3js.org/) est une libraire de visualisation de données qui a déjà été évoquée dans la partie dédiée aux librairies Javascript conseillées. D3 possède un ensemble d'outils pour [afficher / manipuler](https://github.com/mbostock/d3/wiki/Geo-Paths) des données géométrique en prenant en compte la bonne méthode de [projection](https://github.com/mbostock/d3/wiki/Geo-Projections).
