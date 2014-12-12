@@ -20,6 +20,7 @@
     * [HTTP](Autres%20technologies#http)
     * [AJAX](Autres%20technologies#ajax)
     * [REST](Autres%20technologies#rest)
+    * [Serialisation des données (JSON, XML, CSV, etc.)](Autres-technologies#serialisation-des-donn%C3%A9es-json-xml-csv-etc)
     * [Quelques éléments de sécurité](Autres%20technologies#quelques-%C3%A9l%C3%A9ments-de-s%C3%A9curit%C3%A9)
     * [Responsive iFrame](Autres%20technologies#responsive-iframe)
     * [Trucs à la mode](Autres%20technologies#trucs-%C3%A0-la-mode)
