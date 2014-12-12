@@ -36,6 +36,7 @@ D3js n'est absolument pas la seule librairie de visualisation de données exista
 - [Vega](http://trifacta.github.io/vega/) est également une librairie intéressante, basée sur une approche déclarative des data-visualisations.
 - Un catalogues d'[outils pour la data-visualisation](http://selection.datavisualization.ch/) (avec ou sans code).
 - Une [analyse comparative](http://www.miseajournalisme.com/les-20-meilleurs-outils-de-datavisualisation-au-banc-dessai-409/) de quelques outils.
+- Une autre [analyse comparative](http://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_frameworks) un peu plus exhaustive sur Wikipedia.
 
 ## Les données
 
