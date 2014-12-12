@@ -28,6 +28,12 @@ Documentation à consulter:
 - La page Wikipédia de [REST](http://fr.wikipedia.org/wiki/Representational_State_Transfer).
 - Une explication de [ce qu'est REST](http://www.croes.org/gerald/blog/qu-est-ce-que-rest/447/).
 
+## Serialisation des données (JSON, XML, CSV, etc.)
+
+TODO !!!
+
+[Décodage du format CSV](https://code.google.com/p/jquery-csv/)
+
 ## Quelques éléments de sécurité
 *[A consulter !]*
 
