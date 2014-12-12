@@ -47,7 +47,9 @@ Les designer vont vous parler de site *one page* ou *parallax*. Restez stoïques
 
 ### One page et parallax
 
-Le principe est d'avoir tout sur une seule page. On scroll alors pour passer d'une *section* de la page à une autre. Le scroll peut être *normal* ou *parallaxe* (il y a plusieurs plans dans la page, qui défilent à des vitesses différentes). Quelques exemples de librairie utiles pour ce genre de site:
+Le principe est d'avoir tout sur une seule page. On scroll alors pour passer d'une *section* de la page à une autre. Le scroll peut être *normal* ou *parallaxe* (il y a plusieurs plans dans la page, qui défilent à des vitesses différentes). Une explication du concept de single page application est consultable [ici](http://en.wikipedia.org/wiki/Single-page_application).
+
+Quelques exemples de librairie utiles pour ce genre de site:
 - [Parallax.js](http://stolksdorf.github.io/Parallaxjs/).
 - [un second Parallax-JS](https://github.com/razorfish/Parallax-JS).
 - [Un autre Parallax.js](http://matthew.wagerfield.com/parallax/).
@@ -67,7 +69,8 @@ Attention de bien vérifier que ces scripts se comportent bien sur mobile !
 
 ### Site web *responsive* ou *adaptive*
 
-Un site web *responsive* est un site dont le design s'adapte à la taille du périphérique sur lequel il est affiché. Vous trouverez plus d'explications [ici](http://www.alsacreations.com/article/lire/1615-cest-quoi-le-responsive-web-design.html).
+Un site web *[responsive](http://en.wikipedia.org/wiki/Responsive_web_design
+)* est un site dont le design s'adapte à la taille du périphérique sur lequel il est affiché. Vous trouverez plus d'explications [ici](http://www.alsacreations.com/article/lire/1615-cest-quoi-le-responsive-web-design.html).
 On a déjà cité [Bootstrap](http://getbootstrap.com/) comme une libraire capable de simplifier le développement de site web adaptatif, mais il existe bien sûr d'autres solutions comme [Adapt.js](http://adapt.960.gs/)(très léger) ou [Restive.js](http://restivejs.com/).
 
 ### Intégration de vidéos et de son
