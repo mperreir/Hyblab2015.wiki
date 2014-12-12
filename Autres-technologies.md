@@ -28,7 +28,7 @@ Documentation à consulter:
 - La page Wikipédia de [REST](http://fr.wikipedia.org/wiki/Representational_State_Transfer).
 - Une explication de [ce qu'est REST](http://www.croes.org/gerald/blog/qu-est-ce-que-rest/447/).
 
-## Serialisation des données (JSON, XML, CSV, etc.)
+## Formats de données (JSON, XML, CSV, etc.)
 
 Généralement votre serveur va devoir envoyer des données au navigateur par le biais d'un format de [sérialisation de données](http://fr.wikipedia.org/wiki/S%C3%A9rialisation). Ces données peuvent provenir d'une base de données hébergée par le serveur ou d'un fichier stocké dans son arborescence. Dans tous les cas il va falloir que votre code javascript coté client puisse transformer ces données en objets javacript qu'il saura manipuler. Ce 'décodage' des données est plus ou moins direct, en fonction du format initiale renvoyé par le serveur:
 * Les données JSON sont nativement supportés par les navigateurs récents via la commande `JSON.parse()`
