@@ -22,7 +22,7 @@
     * [REST](Autres%20technologies#rest)
     * [Formats de données (JSON, XML, CSV, etc.)](Autres-technologies#formats-de-donn%C3%A9es-json-xml-csv-etc)
     * [Quelques éléments de sécurité](Autres%20technologies#quelques-%C3%A9l%C3%A9ments-de-s%C3%A9curit%C3%A9)
-    * [## Intégration de votre page sur le site du média](https://github.com/mperreir/Hyblab2015/wiki/Autres-technologies#int%C3%A9gration-de-votre-page-sur-le-site-du-m%C3%A9dia)
+    * [Intégration de votre page sur le site du média](https://github.com/mperreir/Hyblab2015/wiki/Autres-technologies#int%C3%A9gration-de-votre-page-sur-le-site-du-m%C3%A9dia)
     * [Trucs à la mode](Autres%20technologies#trucs-%C3%A0-la-mode)
         * [One page et parallax](Autres%20technologies#one-page-et-parallax)
         * [Animations CSS](Autres%20technologies#animations-css)
