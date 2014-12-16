@@ -56,7 +56,7 @@ Il y a plusieurs solutions à ce petit problème:
 - Utiliser des libraire tierces telles que [responsiveiframe](http://npr.github.io/responsiveiframe/) ou [iframe-resizer](http://npr.github.io/responsiveiframe/). Cela nécessitera un peu de javascript du coté de votre application web et de la page du média qui l'héberge.
 - Récupérer le code html de votre application web via une requète AJAX et l'injecter dans le site du média (peut poser quelques souci... à tester)
 
-A vous de voir ce qui est le plus adapté à votre page et votre média (qui est plus ou moins libre sur ses possibilité d’intégration). Un démo de certaines de ces solutions est présente sur le [dépot GitHub](https://github.com/mperreir/Hyblab2015/tree/master/Integration). Vous devrez télécharger ces fichiers pour les tester en local sur votre navigateur web.
+A vous de voir ce qui est le plus adapté à votre page et votre média (qui est plus ou moins libre sur ses possibilité d’intégration). Un démo de certaines de ces solutions est présente sur le [dépot GitHub](https://github.com/mperreir/Hyblab2015/tree/master/Integration). Vous pouvez tester ces solutions [ici](http://rawgit.com/mperreir/Hyblab2015/master/Integration/index.html).
 
 ## Trucs à la mode
 
