@@ -45,10 +45,18 @@ Généralement votre serveur va devoir envoyer des données au navigateur par le
 Documentation à consulter:
 - Un cours présentant quelques [bases de sécurité Web](http://pierre.senellart.com/enseignement/2008-2009/mnt/cours7/cours7.pdf).
     
-## Responsive iFrame
+## Intégration de votre page sur le site du média
 *[Important...]*
 
-Permet d'intégrer correctement vos page dans les sites des médias tout en maintenant un comportement *Responsive*. A consulter à l'adresse suivantes : <http://npr.github.io/responsiveiframe/>
+Pour des raison techniques (tous les médias ne peuvent pas héberger du code nodejs coté serveur), vos application web seront hébergées sur les serveurs de Ouest Médialab. Les médias devront intégrer vos applications via l'utilisation une iFrame. Le problème, c'est que la page hébergée par le média n'aura pas connaissance de la taille de votre application web (qui sera affiché dans l'iFrame). Pour vous compliquer la tâche, il n'est pas possible (pour des raisons de sécurité) de récupérer la taille du contenu d'une iFrame à partir de la page qui la contient (si les deux contenus ne sont pas hébergés sous le même nom de domaine).
+
+Il y a plusieurs solutions à ce petit problème:
+- N'afficher QUE votre contenu sur la page du média dédiée à votre projet. C'est le plus simple et le plus efficace.
+- Plutot que d'utiliser une simple iFrame, intégrer votre application web dans une 'box', par exemple une [colorbox](http://www.jacklmoore.com/colorbox/).
+- Utiliser des libraire tierces telles que [responsiveiframe](http://npr.github.io/responsiveiframe/) ou [iframe-resizer](http://npr.github.io/responsiveiframe/). Cela nécessitera un peu de javascript du coté de votre application web et de la page du média qui l'héberge.
+- Récupérer le code html de votre application web via une requète AJAX et l'injecter dans le site du média (peut poser quelques souci... à tester)
+
+A vous de voir ce qui est le plus adapté à votre page et votre média (qui est plus ou moins libre sur ses possibilité d’intégration).
 
 ## Trucs à la mode
 
