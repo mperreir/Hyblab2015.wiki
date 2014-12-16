@@ -52,7 +52,7 @@ Pour des raison techniques (tous les médias ne peuvent pas héberger du code no
 
 Il y a plusieurs solutions à ce petit problème:
 - N'afficher QUE votre contenu sur la page du média dédiée à votre projet. C'est le plus simple et le plus efficace.
-- Plutot que d'utiliser une simple iFrame, intégrer votre application web dans une 'box', par exemple une [colorbox](http://www.jacklmoore.com/colorbox/).
+- Plutot que d'utiliser une simple iFrame, intégrer votre application web dans une 'box', par exemple une [ilightbox](http://ilightbox.net/).
 - Utiliser des libraire tierces telles que [responsiveiframe](http://npr.github.io/responsiveiframe/) ou [iframe-resizer](http://npr.github.io/responsiveiframe/). Cela nécessitera un peu de javascript du coté de votre application web et de la page du média qui l'héberge.
 - Récupérer le code html de votre application web via une requète AJAX et l'injecter dans le site du média (peut poser quelques souci... à tester)
 
