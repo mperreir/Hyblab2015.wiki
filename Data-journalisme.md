@@ -3,6 +3,8 @@ Le but du jeu du Hyblab est de faire du data-journalisme. Mais encore faut-il sa
 - La [page Wikipedia](http://fr.wikipedia.org/wiki/Journalisme_de_donn%C3%A9es) dédiée au data-journalisme.
 - Une [présentation instructive](http://cfj.oeildupirate.com/jan-2012/) de Pierre Romera.
 - [Le site web](http://www.pirhoo.com/#works) de Pierre Romera.
+- [Un MOOC](http://datajournalismcourse.net/course.php) (en Anglais) sur le data-journalisme
+- [Le guide du data-journalisme](http://jplusplus.github.io/guide-du-datajournalisme/) (livre en licence creative commons)
 
 ## Data-visualisation ?
 
