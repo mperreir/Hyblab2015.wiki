@@ -17,6 +17,7 @@ Vous trouverez ci après des sites donnant des exemples de data-visualisation ou
 - Le [site de David McCandless](http://www.informationisbeautiful.net/), l'un des chantres de la visualisation de données.
 - [Quel type de visualisation pour quelles données ?](http://datavizcatalogue.com/).
 - Des [exemples intéressants](http://www.niceone.org/infodesignpatterns/index.php5#/patterns.php5).
+- Des exemples de [choses à ne pas faire](http://viz.wtf/)
 
 ### En pratique
 
