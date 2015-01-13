@@ -55,6 +55,8 @@ C'est votre meilleur source de données. La plupart des données ouvertes sont r
 
 Ces données sont disponibles soit sous forme de fichier, soit au moyen d'une API (REST ou autre).
 
+Vous trouverez [ici](https://www.data.gouv.fr/fr/dataconnexions) des exemples de projets exploitant des données de l'opendata national (concours Dataconnexions organisé par [etalab](http://www.etalab.gouv.fr/).
+
 #### Les API / services web
 
 De nombreux sites propose des API (souvent REST) permettant de parcourir (une partie) de leurs données. Il serait illusoire de vouloir en faire une liste exhaustive ici, mais on peut citer:
