@@ -14,7 +14,7 @@ Voyons comment faire tout cela...
 ### D'un point de vue théorique
 
 Vous trouverez ci après des sites donnant des exemples de data-visualisation ou expliquant quelle visualisation est adaptées à quel usage:
-- Le [site de David McCandless](http://www.informationisbeautiful.net/), l'un des chantres de la visualisation de données. Voir aussi [ici](http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization) une de ses présentations.
+- Le [site de David McCandless](http://www.informationisbeautiful.net/), l'un des chantres de la visualisation de données. Voir aussi [ici](http://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization) une de ses présentations lors d'un TED Talk.
 - [Quel type de visualisation pour quelles données ?](http://datavizcatalogue.com/).
 - Des [exemples intéressants](http://www.niceone.org/infodesignpatterns/index.php5#/patterns.php5).
 - Des exemples de [choses à ne pas faire](http://viz.wtf/)
