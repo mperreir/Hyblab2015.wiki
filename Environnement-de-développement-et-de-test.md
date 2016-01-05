@@ -9,6 +9,8 @@ Vous pourrez en effet utiliser les [fonctionnalités de partage](https://docs.c9
 
 A titre d'illustration et afin que vous puissiez vous former rapidement aux technologies que vous aurez à utilisez durant le Hyblab, nous avons créé et partagé un workspace d'exemple d'application de visualisation de données. Vous pourrez le consulter ici : <https://ide.c9.io/mperreir/simple-hyblab-example>. Si vous suivez les indications fournies dans le fichier Readme de ce projet et réussissez à lancer le code sur le serveur, vous pourrez consulter l'application de visualisation ici : <https://simple-hyblab-example-mperreir.c9.io/> (si vous avez de la chance, le serveur est peut être déjà lancé et vous pouvez directement consulter l'application).
 
+*Note importante:* Compte tenu du nombre d'étudiants participant au Hyblab, la connexion internet est parfois assez capricieuse. L'utilisation de l'IDE de cloud9 peut donc poser des problèmes. Dans ce cas, vous pouvez effectuer votre développement en local et le synchroniser via Github. Vous devez cependant toujours utiliser C9 pour mettre en ligne votre application web et la partager avec les autres membres de votre groupe et l'équipe d'encadrement.
+
 ## Dépot GitHub
 *[Obligatoire]*
 
