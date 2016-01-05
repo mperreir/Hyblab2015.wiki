@@ -114,4 +114,5 @@ Ce sont principalement des librairies Javascript. Ces outils travaillent génér
 - [D3js](http://d3js.org/) est une libraire de visualisation de données qui a déjà été évoquée dans la partie dédiée aux librairies Javascript conseillées. D3 possède un ensemble d'outils pour [afficher / manipuler](https://github.com/mbostock/d3/wiki/Geo-Paths) des données géométrique en prenant en compte la bonne méthode de [projection](https://github.com/mbostock/d3/wiki/Geo-Projections).
 - [Leafletjs](http://leafletjs.com/) permet de créer / manipuler des cartes et est particulièrement optimisé pour les mobiles.
 - [Openlayers](http://openlayers.org/) est également une libraire javascript de création / manipulation de cartes.
+- [JVectormap](http://jvectormap.com) permet une manipulation très simple des cartes en SVG + javascript et fournit un bon nombre de fonds de carte pour le monde, les pays, les départements français, etc.
 - Vous trouverez également [ici](http://techslides.com/50-javascript-libraries-and-plugins-for-maps) une liste de nombreux outils javascript dédiés à la cartographie.
