@@ -1,4 +1,4 @@
-# Bienvenue dans le Wiki des projets du Hyblab2015 !
+# Bienvenue dans le Wiki des projets du Hyblab2016 !
 
 L'objectif de ce Wiki est de fournir une documentation **collaborative** pour les étudiants du département informatique de Polytech Nantes qui participent à la réalisation technique de ces projets. Vous avez accès ici à un wiki initialement alimenté par l'équipe pédagogique. Les pages de ce Wiki décrivent les différents éléments techniques pouvant être utiles au développement des applications web de data-visualisation du Hyblab. 
 
