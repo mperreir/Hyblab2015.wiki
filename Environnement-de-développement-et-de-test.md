@@ -12,17 +12,17 @@ A titre d'illustration et afin que vous puissiez vous former rapidement aux tech
 ## Dépot GitHub
 *[Obligatoire]*
 
-Nous regrouperons tous les projets **finalisés** sur le dépot GitHub Hyblab2015. Nous vous demandons donc de stocker votre code sur GitHub en suivant la procédure décrite ci-dessous.
+Nous regrouperons tous les projets **finalisés** sur le dépot GitHub Hyblab2016. Nous vous demandons donc de stocker votre code sur GitHub en suivant la procédure décrite ci-dessous.
 
 Chaque équipe projet devra à minima se créer un compte GitHub (si ce n'est pas déjà fait). Vous devrez également lier votre environnement C9.io avec votre compte GitHub, ainsi vous pourrez facilement effectuer vos commit à partir de C9 (en ligne de commande).
 
 Une fois tout ceci mis en place, voici la marche à suivre:
-* A partir de votre compte, effectuez un *fork* du [dépot Hyblab2015](https://github.com/mperreir/Hyblab2015).
+* A partir de votre compte, effectuez un *fork* du [dépot Hyblab2016](https://github.com/mperreir/Hyblab2016).
 * Immédiatement  après le Fork, créez une branche dont le nom sera celui de votre projet, et qui devrait également correspondre au nom d’un des répertoires déjà présents dans le dépôt (ex:  france3)
 * Choisissez cette branche comme la branche active de votre projet
-* Développez votre application web comme bon vous semble en effectuant vos commits et synchronisations avec votre Fork du projet sur GitHub. **Note importante:** il n’y a donc pour l’instant aucune interaction avec le dépôt Hyblab2015 que nous avons créé, hormis lors du fork initial
-* Lorsque votre projet sera terminé et que vous devrez livrer votre code (et seulement à ce moment là). Allez dans votre dépôt sur le site de GitHub et effectuez un  « Pull Request » de votre branche vers la branche Master du dépôt ‘mperreir/Hyblab2015’
-* Une fois que nous aurons accepté et intégré votre ‘Pull request’, votre code sera dans la branche ‘Master’ du dépôt ‘mperreir/Hyblab2014’.
+* Développez votre application web comme bon vous semble en effectuant vos commits et synchronisations avec votre Fork du projet sur GitHub. **Note importante:** il n’y a donc pour l’instant aucune interaction avec le dépôt Hyblab2016 que nous avons créé, hormis lors du fork initial
+* Lorsque votre projet sera terminé et que vous devrez livrer votre code (et seulement à ce moment là). Allez dans votre dépôt sur le site de GitHub et effectuez un  « Pull Request » de votre branche vers la branche Master du dépôt ‘mperreir/Hyblab2016’
+* Une fois que nous aurons accepté et intégré votre ‘Pull request’, votre code sera dans la branche ‘Master’ du dépôt ‘mperreir/Hyblab2016’.
 
 
 
