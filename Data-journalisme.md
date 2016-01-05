@@ -1,5 +1,5 @@
 Le but du jeu du Hyblab est de faire du data-journalisme. Mais encore faut-il savoir ce que c'est ;-). VOici donc quelques ressources générales concernant cette étrange pratique hybride : 
-- Des explication et ressources intéressantes sur [le site du Hyblab](http://www.hyblab.fr/datajournalisme/)
+- Des explication et ressources intéressantes sur [le site du Hyblab](http://datajournalisme2014.hyblab.fr/datajournalisme/)
 - La [page Wikipedia](http://fr.wikipedia.org/wiki/Journalisme_de_donn%C3%A9es) dédiée au data-journalisme.
 - Une [présentation instructive](http://cfj.oeildupirate.com/jan-2012/) de Pierre Romera.
 - [Le site web](http://www.pirhoo.com/#works) de Pierre Romera.
