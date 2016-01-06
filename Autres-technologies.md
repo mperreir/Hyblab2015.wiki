@@ -88,7 +88,7 @@ Attention de bien vérifier que ces scripts se comportent bien sur mobile !
 
 Un site web *[responsive](http://en.wikipedia.org/wiki/Responsive_web_design
 )* est un site dont le design s'adapte à la taille du périphérique sur lequel il est affiché. Vous trouverez plus d'explications [ici](http://www.alsacreations.com/article/lire/1615-cest-quoi-le-responsive-web-design.html).
-On a déjà cité [Bootstrap](http://getbootstrap.com/) comme une libraire capable de simplifier le développement de site web adaptatif, mais il existe bien sûr d'autres solutions comme [Adapt.js](http://adapt.960.gs/)(très léger) ou [Restive.js](http://restivejs.com/).
+On a déjà cité [Bootstrap](http://getbootstrap.com/) comme une libraire capable de simplifier le développement de site web adaptatif, mais il existe bien sûr d'autres solutions comme [Adapt.js](http://adapt.960.gs/) (très léger), [Responsive](http://responsivebp.com) ou [Restive.js](http://restivejs.com/).
 
 ### Intégration de vidéos et de son
 
