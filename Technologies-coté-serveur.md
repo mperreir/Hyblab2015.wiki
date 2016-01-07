@@ -4,7 +4,7 @@
 Plateforme permettant l'exécution de code javascript sur un serveur. Pour plus d'information sur le langage javascript, voir la documentation des technologies client.
 
 Documentation et tutoriels à consulter:
-- [La doc officiel de nodejs](http://nodejs.org/api/).
+- [La doc officielle de nodejs](http://nodejs.org/api/).
 - [Un tutoriel bien fait pour apprendre les bases de nodejs](https://github.com/rvagg/learnyounode).
 
 Cette plateforme peut être étendue à l'aide de nombreux modules additionnels en utilisant un [gestionnaire de packets dédié (npm)](https://nodejsmodules.org/).
