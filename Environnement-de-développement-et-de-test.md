@@ -1,5 +1,5 @@
 ## Cloud9
-*[Obligatoire]*
+*[IDE Conseillé / Machine virtuelle obligatoire]*
 
 [Cloud9](https://c9.io) propose à la fois un environnement de développement en ligne (dans le cloud) et une machine virtuelle pour pouvoir faire tourner le code produit. Nous allons nous en servir pour faire tourner nos application durant les phases de développement et de test. C'est également un bon outil de codage collaboratif !
 
